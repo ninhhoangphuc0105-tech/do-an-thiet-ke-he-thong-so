@@ -1,0 +1,25 @@
+GROUP 8 — FIR + AI TRÊN TANG NANO 20K | BẢN DỌN RTL
+
+Mở project
+1. Giải nén ZIP đầy đủ. Giữ nguyên src, rom, firmware, impl và sim.
+2. Mở Group8_FIR_AI.gprj trong Gowin FPGA Designer. Top: tang20k_top.
+   Thiết bị: GW2AR-LV18QN88C8/I7, phiên bản C.
+3. Chạy Synthesize và Place & Route. Tệp nạp dự kiến: impl/pnr/group8_fir_ai.fs.
+   ZIP này không kèm bitstream cũ: hãy build lại trước khi nạp bản này.
+
+Thay đổi
+- Bỏ Hex7_Seg.v, Seg7_Decoder.v và cổng HEX0 đến HEX5 không nối ra board.
+- Địa chỉ ghi SEG cũ 0x10000008 vẫn được bus xác nhận nhưng không tạo đầu ra
+  và không ghi RAM. Các địa chỉ còn lại giữ nguyên.
+- Giữ firmware, dữ liệu ROM, GPIO (đường LED dự phòng), điều khiển mic,
+  bộ lọc, nhận diện, LED đơn, RGB và các ngõ debug của testbench.
+- Testbench SoC nhả reset và đổi kích thích ở cạnh xuống để tránh tranh
+  chấp với RTL lấy mẫu cạnh lên. docs/BAN_GIAO_GOC.md là tài liệu của bản gốc.
+
+Kiểm tra
+- Icarus Verilog: biên dịch được tang20k_top, tb_soc và tb_voice_pipeline
+  (testbench pipeline cần các define N_SAMPLES, MODE, CPS và STREAM_FILE).
+- Kiểm tra nhanh với firmware thật: khởi động BP/RGB xanh lá; S2 chuyển BP
+  sang HP/RGB xanh dương; mã AI giả lập 5 làm sáng 5 LED và CPU gửi ACK.
+- Chưa có kết quả build lại bằng Gowin hoặc thử trên Tang Nano 20K cho ZIP này.
+  Giữ bản gốc làm bản đối chiếu khi dùng báo cáo đã có số liệu.

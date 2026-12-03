@@ -1,0 +1,137 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ALU.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ALU_Control.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Branch.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Control.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Decode.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\GPIO.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ImmGen.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Instr_Memory.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Load_Store_Unit.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\PC_Logic.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Program_Counter.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Regfile.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\audio_frontend.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\butterfly.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\dc_removal.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fft_accelerator.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fft_controller.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_accelerator.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_coeff_rom.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_controller.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\hamming_rom.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\i2s_rx.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v'
+Analyzing included file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_params.vh'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v":37)
+Back to file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v":37)
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_core.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v'
+Analyzing included file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_params.vh'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":26)
+Back to file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":26)
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_ram.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_trigger.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\normalization.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\rv32i_cpu.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_bus.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_top.v'
+Analyzing included file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_paths.vh'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_top.v":33)
+Back to file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_top.v'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_top.v":33)
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\tang20k_top.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\twiddle_rom.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_led_controller.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_mmio.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_pipeline.v'
+Analyzing included file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_paths.vh'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_pipeline.v":27)
+Back to file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_pipeline.v'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_pipeline.v":27)
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\windowing.v'
+Analyzing Verilog file 'C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ws2812.v'
+Compiling module 'tang20k_top'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\tang20k_top.v":1)
+Compiling module 'soc_top(BUS_WAIT_CYCLES=5)'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_top.v":17)
+Compiling module 'rv32i_cpu'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\rv32i_cpu.v":2)
+Compiling module 'Program_Counter'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Program_Counter.v":5)
+Compiling module 'Decode'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Decode.v":8)
+Compiling module 'Control'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Control.v":14)
+Compiling module 'Regfile'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Regfile.v":10)
+Compiling module 'ImmGen'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ImmGen.v":9)
+Compiling module 'ALU_Control'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ALU_Control.v":8)
+Compiling module 'ALU'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ALU.v":5)
+Compiling module 'Branch'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Branch.v":7)
+Compiling module 'Load_Store_Unit'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Load_Store_Unit.v":9)
+Compiling module 'PC_Logic'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\PC_Logic.v":5)
+Compiling module 'soc_bus(WAIT_CYCLES=5)'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\soc_bus.v":1)
+Compiling module 'Instr_Memory'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Instr_Memory.v":1)
+Extracting RAM for identifier 'mem'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Instr_Memory.v":9)
+Compiling module 'Data_RAM'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v":11)
+Extracting RAM for identifier 'bank0'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v":23)
+Extracting RAM for identifier 'bank1'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v":24)
+Extracting RAM for identifier 'bank2'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v":25)
+Extracting RAM for identifier 'bank3'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v":26)
+Extracting RAM for identifier 'init_mem'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\Data_RAM.v":35)
+Compiling module 'GPIO'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\GPIO.v":7)
+Compiling module 'voice_led_controller'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_led_controller.v":3)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 4("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_led_controller.v":24)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_led_controller.v":32)
+Compiling module 'voice_mmio'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_mmio.v":16)
+Compiling module 'audio_frontend'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\audio_frontend.v":19)
+Compiling module 'i2s_rx'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\i2s_rx.v":30)
+Compiling module 'dc_removal'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\dc_removal.v":21)
+Compiling module 'normalization'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\normalization.v":21)
+Compiling module 'voice_pipeline'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\voice_pipeline.v":11)
+Compiling module 'fir_accelerator'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_accelerator.v":12)
+Compiling module 'fir_controller'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_controller.v":9)
+Compiling module 'fir_coeff_rom'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_coeff_rom.v":8)
+Extracting RAM for identifier 'rom_lp'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_coeff_rom.v":19)
+Extracting RAM for identifier 'rom_bp'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_coeff_rom.v":20)
+Extracting RAM for identifier 'rom_hp'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fir_coeff_rom.v":21)
+Compiling module 'kws_core'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_core.v":12)
+Compiling module 'kws_features'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":16)
+Extracting RAM for identifier 'aring'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":29)
+Extracting RAM for identifier 'mel_seg'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":84)
+Extracting RAM for identifier 'mel_u'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":85)
+Extracting RAM for identifier 'log_lut'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":86)
+Extracting RAM for identifier 'acc'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":105)
+Extracting RAM for identifier 'fring'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":127)
+WARN  (EX2526) : Entry size 12 at rom/mel_u.mem:0 does not match memory width 9("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":89)
+WARN  (EX2526) : Entry size 8 at rom/log_lut.mem:0 does not match memory width 5("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_features.v":90)
+Compiling module 'windowing'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\windowing.v":17)
+Compiling module 'hamming_rom'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\hamming_rom.v":7)
+Compiling module 'fft_accelerator(HALF_SPECTRUM=1)'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fft_accelerator.v":11)
+Extracting RAM for identifier 'mem_re'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fft_accelerator.v":31)
+Extracting RAM for identifier 'mem_im'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fft_accelerator.v":32)
+Compiling module 'fft_controller(HALF_SPECTRUM=1)'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\fft_controller.v":11)
+Compiling module 'twiddle_rom'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\twiddle_rom.v":7)
+Extracting RAM for identifier 'cos_mem'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\twiddle_rom.v":17)
+Extracting RAM for identifier 'sin_mem'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\twiddle_rom.v":18)
+Compiling module 'butterfly'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\butterfly.v":9)
+Compiling module 'kws_trigger'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_trigger.v":15)
+Extracting RAM for identifier 'hist'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_trigger.v":31)
+Compiling module 'kws_cnn'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v":19)
+Extracting RAM for identifier 'wrom'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v":40)
+Extracting RAM for identifier 'brom'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v":41)
+Extracting RAM for identifier 'gmax'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_cnn.v":46)
+Compiling module 'kws_ram(DW=7)'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_ram.v":5)
+Extracting RAM for identifier 'mem'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\kws_ram.v":13)
+Compiling module 'ws2812'("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\ws2812.v":10)
+NOTE  (EX0101) : Current top module is "tang20k_top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "Decode" instantiated to "DC_uut" is swept in optimizing("C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\rv32i_cpu.v":69)
+[95%] Generate netlist file "C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\impl\gwsynthesis\group8_fir_ai.vg" completed
+[100%] Generate report file "C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\impl\gwsynthesis\group8_fir_ai_syn.rpt.html" completed
+GowinSynthesis finish

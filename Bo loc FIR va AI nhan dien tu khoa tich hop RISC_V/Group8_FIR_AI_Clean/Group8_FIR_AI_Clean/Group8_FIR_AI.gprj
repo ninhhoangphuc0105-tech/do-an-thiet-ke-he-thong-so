@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2AR-18C" pn="GW2AR-LV18QN88C8/I7">gw2ar18c-000</Device>
+    <FileList>
+        <File path="src/ALU.v" type="file.verilog" enable="1" />
+        <File path="src/ALU_Control.v" type="file.verilog" enable="1" />
+        <File path="src/Branch.v" type="file.verilog" enable="1" />
+        <File path="src/Control.v" type="file.verilog" enable="1" />
+        <File path="src/Data_RAM.v" type="file.verilog" enable="1" />
+        <File path="src/Decode.v" type="file.verilog" enable="1" />
+        <File path="src/GPIO.v" type="file.verilog" enable="1" />
+        <File path="src/ImmGen.v" type="file.verilog" enable="1" />
+        <File path="src/Instr_Memory.v" type="file.verilog" enable="1" />
+        <File path="src/Load_Store_Unit.v" type="file.verilog" enable="1" />
+        <File path="src/PC_Logic.v" type="file.verilog" enable="1" />
+        <File path="src/Program_Counter.v" type="file.verilog" enable="1" />
+        <File path="src/Regfile.v" type="file.verilog" enable="1" />
+        <File path="src/audio_frontend.v" type="file.verilog" enable="1" />
+        <File path="src/butterfly.v" type="file.verilog" enable="1" />
+        <File path="src/dc_removal.v" type="file.verilog" enable="1" />
+        <File path="src/fft_accelerator.v" type="file.verilog" enable="1" />
+        <File path="src/fft_controller.v" type="file.verilog" enable="1" />
+        <File path="src/fir_accelerator.v" type="file.verilog" enable="1" />
+        <File path="src/fir_coeff_rom.v" type="file.verilog" enable="1" />
+        <File path="src/fir_controller.v" type="file.verilog" enable="1" />
+        <File path="src/hamming_rom.v" type="file.verilog" enable="1" />
+        <File path="src/i2s_rx.v" type="file.verilog" enable="1" />
+        <File path="src/kws_cnn.v" type="file.verilog" enable="1" />
+        <File path="src/kws_core.v" type="file.verilog" enable="1" />
+        <File path="src/kws_features.v" type="file.verilog" enable="1" />
+        <File path="src/kws_ram.v" type="file.verilog" enable="1" />
+        <File path="src/kws_trigger.v" type="file.verilog" enable="1" />
+        <File path="src/normalization.v" type="file.verilog" enable="1" />
+        <File path="src/rv32i_cpu.v" type="file.verilog" enable="1" />
+        <File path="src/soc_bus.v" type="file.verilog" enable="1" />
+        <File path="src/soc_top.v" type="file.verilog" enable="1" />
+        <File path="src/tang20k_top.v" type="file.verilog" enable="1" />
+        <File path="src/twiddle_rom.v" type="file.verilog" enable="1" />
+        <File path="src/voice_led_controller.v" type="file.verilog" enable="1" />
+        <File path="src/voice_mmio.v" type="file.verilog" enable="1" />
+        <File path="src/voice_pipeline.v" type="file.verilog" enable="1" />
+        <File path="src/windowing.v" type="file.verilog" enable="1" />
+        <File path="src/ws2812.v" type="file.verilog" enable="1" />
+        <File path="src/tang20k.cst" type="file.cst" enable="1" />
+        <File path="src/tang20k.sdc" type="file.sdc" enable="1" />
+    </FileList>
+</Project>

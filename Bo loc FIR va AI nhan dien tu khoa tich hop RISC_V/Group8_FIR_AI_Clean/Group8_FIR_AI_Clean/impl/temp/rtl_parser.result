@@ -1,0 +1,346 @@
+[
+ {
+  "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/tang20k_top.v",
+  "InstLine" : 1,
+  "InstName" : "tang20k_top",
+  "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/tang20k_top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "tang20k_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/tang20k_top.v",
+    "InstLine" : 32,
+    "InstName" : "soc_uut",
+    "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+    "ModuleLine" : 17,
+    "ModuleName" : "soc_top",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 61,
+      "InstName" : "cpu_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+      "ModuleLine" : 2,
+      "ModuleName" : "rv32i_cpu",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 47,
+        "InstName" : "PC_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Program_Counter.v",
+        "ModuleLine" : 5,
+        "ModuleName" : "Program_Counter"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 55,
+        "InstName" : "DC_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Decode.v",
+        "ModuleLine" : 8,
+        "ModuleName" : "Decode"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 71,
+        "InstName" : "CT_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Control.v",
+        "ModuleLine" : 14,
+        "ModuleName" : "Control"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 95,
+        "InstName" : "RF_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Regfile.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "Regfile"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 107,
+        "InstName" : "IG_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ImmGen.v",
+        "ModuleLine" : 9,
+        "ModuleName" : "ImmGen"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 113,
+        "InstName" : "AC_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ALU_Control.v",
+        "ModuleLine" : 8,
+        "ModuleName" : "ALU_Control"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 120,
+        "InstName" : "ALU_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ALU.v",
+        "ModuleLine" : 5,
+        "ModuleName" : "ALU"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 128,
+        "InstName" : "BR_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Branch.v",
+        "ModuleLine" : 7,
+        "ModuleName" : "Branch"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 136,
+        "InstName" : "LSU_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Load_Store_Unit.v",
+        "ModuleLine" : 9,
+        "ModuleName" : "Load_Store_Unit"
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+        "InstLine" : 146,
+        "InstName" : "PCL_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/PC_Logic.v",
+        "ModuleLine" : 5,
+        "ModuleName" : "PC_Logic"
+       }
+      ]
+     },
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 81,
+      "InstName" : "bus_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_bus.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "soc_bus"
+     },
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 106,
+      "InstName" : "IM_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Instr_Memory.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "Instr_Memory"
+     },
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 138,
+      "InstName" : "DR_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Data_RAM.v",
+      "ModuleLine" : 11,
+      "ModuleName" : "Data_RAM"
+     },
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 156,
+      "InstName" : "GPIO_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/GPIO.v",
+      "ModuleLine" : 7,
+      "ModuleName" : "GPIO"
+     },
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 182,
+      "InstName" : "ai_led_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_led_controller.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "voice_led_controller"
+     },
+     {
+      "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+      "InstLine" : 193,
+      "InstName" : "voice_uut",
+      "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_mmio.v",
+      "ModuleLine" : 16,
+      "ModuleName" : "voice_mmio",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_mmio.v",
+        "InstLine" : 45,
+        "InstName" : "frontend_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/audio_frontend.v",
+        "ModuleLine" : 19,
+        "ModuleName" : "audio_frontend",
+        "SubInsts" : [
+         {
+          "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/audio_frontend.v",
+          "InstLine" : 53,
+          "InstName" : "u_i2s",
+          "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/i2s_rx.v",
+          "ModuleLine" : 30,
+          "ModuleName" : "i2s_rx"
+         },
+         {
+          "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/audio_frontend.v",
+          "InstLine" : 72,
+          "InstName" : "u_dc",
+          "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/dc_removal.v",
+          "ModuleLine" : 21,
+          "ModuleName" : "dc_removal"
+         },
+         {
+          "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/audio_frontend.v",
+          "InstLine" : 79,
+          "InstName" : "u_norm",
+          "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/normalization.v",
+          "ModuleLine" : 21,
+          "ModuleName" : "normalization"
+         }
+        ]
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_mmio.v",
+        "InstLine" : 56,
+        "InstName" : "pipe_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_pipeline.v",
+        "ModuleLine" : 11,
+        "ModuleName" : "voice_pipeline",
+        "SubInsts" : [
+         {
+          "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_pipeline.v",
+          "InstLine" : 41,
+          "InstName" : "u_fir",
+          "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_accelerator.v",
+          "ModuleLine" : 12,
+          "ModuleName" : "fir_accelerator",
+          "SubInsts" : [
+           {
+            "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_accelerator.v",
+            "InstLine" : 38,
+            "InstName" : "u_controller",
+            "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_controller.v",
+            "ModuleLine" : 9,
+            "ModuleName" : "fir_controller"
+           },
+           {
+            "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_accelerator.v",
+            "InstLine" : 47,
+            "InstName" : "u_coeff_rom",
+            "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_coeff_rom.v",
+            "ModuleLine" : 8,
+            "ModuleName" : "fir_coeff_rom"
+           }
+          ]
+         },
+         {
+          "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_pipeline.v",
+          "InstLine" : 51,
+          "InstName" : "u_kws",
+          "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_core.v",
+          "ModuleLine" : 12,
+          "ModuleName" : "kws_core",
+          "SubInsts" : [
+           {
+            "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_core.v",
+            "InstLine" : 30,
+            "InstName" : "u_feat",
+            "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_features.v",
+            "ModuleLine" : 16,
+            "ModuleName" : "kws_features",
+            "SubInsts" : [
+             {
+              "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_features.v",
+              "InstLine" : 66,
+              "InstName" : "u_win",
+              "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/windowing.v",
+              "ModuleLine" : 17,
+              "ModuleName" : "windowing",
+              "SubInsts" : [
+               {
+                "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/windowing.v",
+                "InstLine" : 40,
+                "InstName" : "u_rom",
+                "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/hamming_rom.v",
+                "ModuleLine" : 7,
+                "ModuleName" : "hamming_rom"
+               }
+              ]
+             },
+             {
+              "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_features.v",
+              "InstLine" : 76,
+              "InstName" : "u_fft",
+              "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_accelerator.v",
+              "ModuleLine" : 11,
+              "ModuleName" : "fft_accelerator",
+              "SubInsts" : [
+               {
+                "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_accelerator.v",
+                "InstLine" : 38,
+                "InstName" : "u_controller",
+                "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_controller.v",
+                "ModuleLine" : 11,
+                "ModuleName" : "fft_controller"
+               },
+               {
+                "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_accelerator.v",
+                "InstLine" : 47,
+                "InstName" : "u_twiddle",
+                "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/twiddle_rom.v",
+                "ModuleLine" : 7,
+                "ModuleName" : "twiddle_rom"
+               },
+               {
+                "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_accelerator.v",
+                "InstLine" : 50,
+                "InstName" : "u_butterfly",
+                "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/butterfly.v",
+                "ModuleLine" : 9,
+                "ModuleName" : "butterfly"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_core.v",
+            "InstLine" : 36,
+            "InstName" : "u_trig",
+            "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_trigger.v",
+            "ModuleLine" : 15,
+            "ModuleName" : "kws_trigger"
+           },
+           {
+            "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_core.v",
+            "InstLine" : 103,
+            "InstName" : "u_cnn",
+            "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_cnn.v",
+            "ModuleLine" : 19,
+            "ModuleName" : "kws_cnn",
+            "SubInsts" : [
+             {
+              "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_cnn.v",
+              "InstLine" : 102,
+              "InstName" : "u_buf_a",
+              "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_ram.v",
+              "ModuleLine" : 5,
+              "ModuleName" : "kws_ram"
+             },
+             {
+              "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_cnn.v",
+              "InstLine" : 107,
+              "InstName" : "u_buf_b",
+              "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_ram.v",
+              "ModuleLine" : 5,
+              "ModuleName" : "kws_ram"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "InstFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_mmio.v",
+        "InstLine" : 64,
+        "InstName" : "rgb_uut",
+        "ModuleFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ws2812.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "ws2812"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

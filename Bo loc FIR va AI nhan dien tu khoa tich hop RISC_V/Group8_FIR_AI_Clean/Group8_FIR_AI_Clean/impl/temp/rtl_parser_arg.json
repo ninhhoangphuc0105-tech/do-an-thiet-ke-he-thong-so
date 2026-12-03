@@ -1,0 +1,169 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ALU.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ALU_Control.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Branch.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Control.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Data_RAM.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Decode.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/GPIO.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ImmGen.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Instr_Memory.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Load_Store_Unit.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/PC_Logic.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Program_Counter.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/Regfile.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/audio_frontend.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/butterfly.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/dc_removal.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_accelerator.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fft_controller.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_accelerator.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_coeff_rom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/fir_controller.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/hamming_rom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/i2s_rx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_cnn.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_core.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_features.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_ram.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/kws_trigger.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/normalization.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/rv32i_cpu.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_bus.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/soc_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/tang20k_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/twiddle_rom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_led_controller.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_mmio.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/voice_pipeline.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/windowing.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/src/ws2812.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+  "src"
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/Lecoo Fighter/Downloads/Group8_FIR_AI_Clean/Group8_FIR_AI_Clean/impl/temp/rtl_parser.result",
+ "Top" : "tang20k_top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

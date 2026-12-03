@@ -1,0 +1,18 @@
+-d C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\impl\gwsynthesis\group8_fir_ai.vg
+-p GW2AR-18C-QFN88-8
+-pn GW2AR-LV18QN88C8/I7
+-cst C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\tang20k.cst
+-cfg C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\impl\pnr\device.cfg
+-sdc C:\Users\Lecoo Fighter\Downloads\Group8_FIR_AI_Clean\Group8_FIR_AI_Clean\src\tang20k.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
